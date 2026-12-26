@@ -1,0 +1,28 @@
+Computer vision is a field of Artificial Intelligence that enables computers to interpret and process visual information
+
+To a computer a image is essentially numerical data
+
+MSS=multiple screen shots
+It is a python library to capture screenshots of your computer screen
+
+To install MSS 
+python3 -m pip install mss
+
+Verification
+python3 -c "import mss; print("MSS installed succesfully")
+
+#OpenCV
+#It is library that helps a computer process and analyze image and videos
+#We will use opencv to
+#read screenshots convert images to greyscale resize image
+
+#Install 
+#python3 -m pip install opencv-python
+
+#Verification
+#python -c "importcv2;print(cv2.__version__)"
+
+#To opencv it is a collection of pixel values
+#Represents color channel intensities in BGR form 
+
+
