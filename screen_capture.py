@@ -3,10 +3,12 @@ import mss.tools
 
 #create a screenshot object
 #This opens the screen capture
-#with statement automatically handles the cleanup when we finish using it
+#with statement automatically handles the cleanup 
+#when we finish using it
 with mss.mss() as screenshot:
 
-    #MSS provides information about available monitors
+    #MSS provides information about 
+    # available monitors
     #monitors[0] represents the combined virtual desktop
     #monitors[1] represents the first monitor
     #monitors[2] represents the second monitor,if available
